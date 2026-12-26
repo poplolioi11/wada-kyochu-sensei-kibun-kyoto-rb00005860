@@ -1,0 +1,27 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《和田恭仲先生記聞》轉錄（京都大学附属図書館 富士川文庫，年代未詳寫本） / Wada Kyōchū Sensei kibun, an undated manuscript in the Fujikawa Collection at Kyoto University Library",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "和田恭仲先生記聞（富士川文庫 ワ/32）",
+      "authors": [
+        {
+          "name": "京都大学附属図書館"
+        }
+      ],
+      "doi": "10.82748/rb00005860",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005860"
+    }
+  ]
+}
