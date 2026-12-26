@@ -25,3 +25,17 @@ Wada Kyōchū Sensei kibun records clinical cases and observations in Japanese. 
 Find p011-c004 in document.json to inspect alternatives for 家 and 方. Compare the opening 一 of p011-c007 on the same canvas. The image identifier links to the source.
 
 [京都大学附属図書館所蔵『和田恭仲先生記聞』](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005860)
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與引用 / Version and citation
+
+引用本次轉錄請使用 [v0.2.0 版本 DOI](https://doi.org/10.5281/zenodo.25664080)。查閱同一作品的歷次版本，請使用[全版本 DOI](https://doi.org/10.5281/zenodo.25664079)。
+
+Cite [v0.2.0](https://doi.org/10.5281/zenodo.25664080) for this transcription. The [series DOI](https://doi.org/10.5281/zenodo.25664079) links all versions.
+
+封包內的校驗清單適用於 [GitHub 固定發行包](https://github.com/poplolioi11/wada-kyochu-sensei-kibun-kyoto-rb00005860/releases/tag/v0.2.0)和 Zenodo 的同一份 ZIP。主分支的說明與引用資料會隨封存資訊更新。
+
+The checksums in the release apply to the identical ZIP on GitHub and Zenodo. Documentation and citation metadata on the main branch may be updated after archiving.
+
+<!-- ancient-archive-citation:end -->

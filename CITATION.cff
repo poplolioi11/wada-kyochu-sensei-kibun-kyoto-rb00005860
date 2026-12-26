@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《和田恭仲先生記聞》轉錄（京都大学附属図書館 富士川文庫，年代未詳寫本） / Wada Kyōchū Sensei kibun, an undated manuscript in the Fujikawa Collection at Kyoto University Library",
+  "title": "《和田恭仲先生記聞》轉錄(京都大学附属図書館 富士川文庫,年代未詳寫本) / Wada Kyōchū Sensei kibun, an undated manuscript in the Fujikawa Collection at Kyoto University Library",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -22,6 +22,30 @@
       ],
       "doi": "10.82748/rb00005860",
       "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005860"
+    }
+  ],
+  "keywords": [
+    "醫學史",
+    "日本史",
+    "日本醫學",
+    "醫案",
+    "寫本",
+    "富士川文庫",
+    "和田恭仲先生記聞",
+    "History of Medicine",
+    "Japanese history",
+    "Japanese medicine",
+    "Case records",
+    "Manuscript studies",
+    "Fujikawa Collection",
+    "Wada Kyōchū Sensei kibun"
+  ],
+  "doi": "10.5281/zenodo.25664080",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25664079",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
